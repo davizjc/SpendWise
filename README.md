@@ -1,6 +1,6 @@
 # SpendWise
 
-Smart personal finance tracker — track spending, set budgets, save toward goals, split expenses with friends, and see where your money goes.
+Smart personal finance tracker — track spending, set budgets, save toward goals, split expenses with friends, and see where your money goes. Rebuild from old project
 
 Built with Next.js 16 (App Router), Supabase (Postgres + Auth), Tailwind CSS, and Recharts.
 
@@ -65,4 +65,3 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). New accounts can be created from the sign-up page, or via Google OAuth.
